@@ -1,3 +1,3 @@
 - [[Intro]]
 - [[Description]]
-- [[Demonstration of Application Working]]
+- [[Demonstration of App Working]]
