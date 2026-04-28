@@ -22,4 +22,6 @@
 
 
 # How Gemini is used and what calls were made
-## [Show results of new room + backend call history]
+<img width="1470" height="718" alt="request" src="https://github.com/user-attachments/assets/0b50c124-1f1c-4f42-94a3-fc07d8f2bb28" />
+<img width="1470" height="583" alt="response" src="https://github.com/user-attachments/assets/ea232bbe-c09a-4202-9438-6254d3b83aa3" />
+<img width="1454" height="708" alt="overview of gcr" src="https://github.com/user-attachments/assets/ed55e25d-eece-4d95-b31d-49bb4f3f3b63" />
