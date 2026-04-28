@@ -1,0 +1,1 @@
+Our code is consistently Camel Case and our code is commented.
