@@ -4,6 +4,10 @@
 <img width="1380" height="732" alt="Screenshot 2026-04-28 at 10 29 18" src="https://github.com/user-attachments/assets/846e1ea3-561b-4c7f-a298-ece87b1d9709" />
 <img width="1382" height="653" alt="Screenshot 2026-04-28 at 10 29 43" src="https://github.com/user-attachments/assets/e79a209e-85b1-43e8-b247-97ca63736c98" />
 
+## User 2 -
+<img width="534" height="1160" alt="user2-2" src="https://github.com/user-attachments/assets/8ec21364-41ae-48ca-8d60-b5ab6837fb71" />
+<img width="534" height="1160" alt="user2-1" src="https://github.com/user-attachments/assets/a482f401-02bd-4d6d-8342-0fd0109117de" />
+
 # Results after using image from [Social Media Name]
 [Post images here]
 
