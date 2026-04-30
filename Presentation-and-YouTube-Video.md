@@ -1,3 +1,4 @@
-Slide Deck PDF: https://docs.google.com/presentation/d/1m1hPQL38xDrt5E7Z4pzl8HB3W47AqDSO/edit?usp=sharing&ouid=110746976879218866733&rtpof=true&sd=true
+Slide Deck PDF: [CS651 Project 2 Slides.pptx.pdf](https://github.com/user-attachments/files/27233483/CS651.Project.2.Slides.pptx.pdf)
 
 YouTube Video: https://youtu.be/GMpn_--6dNI
+
