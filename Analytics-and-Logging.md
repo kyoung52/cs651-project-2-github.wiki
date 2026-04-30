@@ -1,1 +1,2 @@
-PDF for website analytics: https://docs.google.com/document/d/17Guu1md1Qpr68Kno8bmzeEVJr_3d9K6ekZ_RstyqOes/edit?tab=t.0
+PDF for website analytics: 
+[CS651 Analytics and Logging.pdf](https://github.com/user-attachments/files/27234553/CS651.Analytics.and.Logging.pdf)
