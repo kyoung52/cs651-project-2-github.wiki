@@ -8,6 +8,12 @@
 <img width="534" height="1160" alt="user2-2" src="https://github.com/user-attachments/assets/8ec21364-41ae-48ca-8d60-b5ab6837fb71" />
 <img width="534" height="1160" alt="user2-1" src="https://github.com/user-attachments/assets/a482f401-02bd-4d6d-8342-0fd0109117de" />
 
+# Using Social Network X
+<img width="1450" height="704" alt="Screenshot 2026-04-30 at 08 46 40" src="https://github.com/user-attachments/assets/de5f2f44-aceb-464e-9934-18329b8bf483" />
+<img width="1381" height="687" alt="Screenshot 2026-04-30 at 08 48 15" src="https://github.com/user-attachments/assets/c2638a14-c3b8-4846-b222-2fa9dc00bbb7" />
+<img width="1318" height="678" alt="Screenshot 2026-04-30 at 08 48 22" src="https://github.com/user-attachments/assets/dbf04b52-17f6-4f55-80d4-702ef1e44d06" />
+<img width="1296" height="704" alt="Screenshot 2026-04-30 at 08 48 28" src="https://github.com/user-attachments/assets/32442a3f-7970-437c-b74a-f3fbee39d320" />
+
 # How audio is gathered and what changes it causes
 <img width="386" height="517" alt="Screenshot 2026-04-29 at 22 08 42" src="https://github.com/user-attachments/assets/2ea02e55-3192-442d-8baf-57f00609d5bf" />
 <img width="568" height="637" alt="Screenshot 2026-04-29 at 22 10 33" src="https://github.com/user-attachments/assets/e74a3948-3c19-451d-88a5-528bb7f5c78a" />
