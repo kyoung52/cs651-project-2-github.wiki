@@ -6,3 +6,4 @@
 - [[Code]]
 - [[Presentation and YouTube Video]]
 - [[Analytics and Logging]]
+- [[Proposal]]
