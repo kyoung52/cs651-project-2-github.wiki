@@ -1,1 +1,1 @@
-PDF for website analytics: [insert PDF here]
+PDF for website analytics: https://docs.google.com/document/d/17Guu1md1Qpr68Kno8bmzeEVJr_3d9K6ekZ_RstyqOes/edit?tab=t.0#heading=h.gsij0gdxn3hm
